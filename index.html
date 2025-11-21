@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tap To Coin</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial;
+        background: linear-gradient(135deg,#ffca28,#ff9800);
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* --- TOP ADS --- */
+    .top-ads {
+        width: 100%;
+        text-align: center;
+        margin-top: 5px;
+    }
+
+    /* --- GAME AREA --- */
+    .game-area {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    #circle {
+        width: 130px;
+        height: 130px;
+        background: black;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        font-size: 26px;
+        font-weight: bold;
+        user-select: none;
+        box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    }
+
+    #coins {
+        margin-top: 20px;
+        font-size: 28px;
+        font-weight: bold;
+        color: #222;
+    }
+
+    /* --- BOTTOM ADS --- */
+    .bottom-ads {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+</style>
+</head>
+<body>
+
+<!-- 🔝 TOP ADS (पहला वाला) -->
+<div class="top-ads">
+<script type="text/javascript">
+    atOptions = {
+        'key' : '9fac7736e45e0bdb93cb99f373a56d3f',
+        'format' : 'iframe',
+        'height' : 50,
+        'width' : 320,
+        'params' : {}
+    };
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/9fac7736e45e0bdb93cb99f373a56d3f/invoke.js"></script>
+
+<!-- 🔝 TOP ADS NEW (आपका नया वाला – नीचे add किया हुआ) -->
+<script type='text/javascript' src='//pl28103379.effectivegatecpm.com/65/f4/38/65f43873200aed4f498b6134979dc468.js'></script>
+</div>
+
+
+
+<!-- 🎮 GAME AREA -->
+<div class="game-area">
+    <div id="circle">TAP</div>
+    <div id="coins">Coins: 0</div>
+</div>
+
+
+
+<!-- 🔻 BOTTOM ADS -->
+<div class="bottom-ads">
+<script type="text/javascript">
+    atOptions = {
+        'key' : '572d96d8ff6980b3791045c3d6ac77ca',
+        'format' : 'iframe',
+        'height' : 50,
+        'width' : 320,
+        'params' : {}
+    };
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/572d96d8ff6980b3791045c3d6ac77ca/invoke.js"></script>
+</div>
+
+
+
+<!-- POPUP AD (5 Click पर) -->
+<script async="async" data-cfasync="false" src="//pl28095280.effectivegatecpm.com/add27c87d31f286e13e4cd2e09240067/invoke.js"></script>
+<div id="container-add27c87d31f286e13e4cd2e09240067"></div>
+
+<!-- Extra popup ad -->
+<script type='text/javascript' src='//pl28103334.effectivegatecpm.com/4d/80/88/4d8088a78cd577764928b5b45b00b493.js'></script>
+
+<!-- External popup URL trigger -->
+<script>
+function openExternalPopup() {
+    window.open("https://www.effectivegatecpm.com/s1154j0xp?key=8eb227b5e09c01fef3a225a54d2f71fb", "_blank");
+}
+</script>
+
+
+
+<!-- 🎮 GAME SCRIPT -->
+<script>
+let coins = 0;
+let tapCount = 0;
+
+const circle = document.getElementById("circle");
+const coinText = document.getElementById("coins");
+
+circle.addEventListener("click", () => {
+    coins++;
+    tapCount++;
+
+    coinText.innerHTML = "Coins: " + coins;
+
+    // 5 CLICK पर POPUP AD
+    if (tapCount === 5) {
+        tapCount = 0;
+        // PopAds Script Trigger
+        openExternalPopup();
+    }
+});
+</script>
+
+</body>
+</html>
